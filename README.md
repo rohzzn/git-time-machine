@@ -1,5 +1,7 @@
 # Git Time Machine
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 🕰️ An elegant and powerful CLI tool for visualizing git repository history with real-time analysis and beautiful formatting.
 
 
